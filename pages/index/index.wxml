@@ -1,0 +1,49 @@
+<!--pages/index/index.wxml-->
+<view class="container">
+  <!-- 宠物信息卡片 -->
+  <view class="pet-card">
+    <view class="pet-avatar">
+      <text class="pet-emoji">🐱</text>
+    </view>
+    <view class="pet-info">
+      <text class="pet-name">{{petName}}</text>
+      <text class="pet-level">等级 {{petLevel}}</text>
+      <view class="exp-bar">
+        <view class="exp-fill" style="width: {{petExp}}%"></view>
+      </view>
+      <text class="exp-text">经验值: {{petExp}}%</text>
+    </view>
+  </view>
+
+  <!-- 状态信息 -->
+  <view class="status-card">
+    <view class="status-item">
+      <text class="status-label">上次喂食</text>
+      <text class="status-value">{{lastFeeding}}</text>
+    </view>
+    <view class="status-item">
+      <text class="status-label">下次喂食</text>
+      <text class="status-value">{{nextFeeding}}</text>
+    </view>
+  </view>
+
+  <!-- 操作按钮 -->
+  <view class="action-buttons">
+    <button class="action-btn feed-btn" bindtap="feedPet">
+      <text class="btn-icon">🍽️</text>
+      <text>喂食</text>
+    </button>
+    <button class="action-btn play-btn" bindtap="playWithPet">
+      <text class="btn-icon">🎮</text>
+      <text>玩耍</text>
+    </button>
+  </view>
+
+  <!-- 快速入口 -->
+  <view class="quick-actions">
+    <button class="quick-btn" bindtap="goToReminder">
+      <text class="quick-icon">⏰</text>
+      <text>消息提醒</text>
+    </button>
+  </view>
+</view>
